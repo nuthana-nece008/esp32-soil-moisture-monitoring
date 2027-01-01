@@ -109,3 +109,16 @@ By combining ESP32, sensors, LED indicators, audio alerts, and Telegram notifica
 Project Type: Team-Based Engineering Project
 
 Domain: Embedded Systems | Internet of Things (IoT) | Smart Agriculture | Environmental Monitoring
+## 📸 Project Photographs
+
+### Hardware Setup
+![Hardware Setup](project_hardware_setup.jpg)
+
+### Telegram Alerts
+![Telegram Alerts](telegram_alerts.jpg)
+
+### ThingSpeak Dashboard
+![ThingSpeak Dashboard](thingspeak_dashboard.jpg)
+
+### Hardware Side View
+![Hardware Side View](hardware_setup_side_view.jpg)
